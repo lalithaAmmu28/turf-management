@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@turf.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@user.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": "48bf",
+      "name": "Lalitha",
+      "email": "lalithaammu4180@gmail.com",
+      "password": "123456",
+      "role": "user"
+    }
+  ],
+  "turfs": [
+    {
+      "id": "1",
+      "title": "Soccer Turf",
+      "location": "Downtown1",
+      "price": 500,
+      "description": "Full-size soccer turf"
+    },
+    {
+      "id": "644c",
+      "title": "tuff tuf",
+      "location": "uptown",
+      "price": "1000",
+      "description": "half size"
+    }
+  ],
+  "cart": [],
+  "bookings": []
+}
